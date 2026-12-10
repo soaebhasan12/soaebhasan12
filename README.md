@@ -62,21 +62,10 @@ solve real problems and learn from experienced collaborators.
   - Returns page-level cited answers via Groq; async ingestion with Celery/Redis
   - Deployed as a Django REST API with React/Tailwind frontend
  
-- **Stereo Distance Estimation with OpenCV** | (C++/Qt, OpenCV)	[Repo](https://github.com/soaebhasan12/stereo-distance-estimation-with-opencv)
-  - Developed a desktop application for stereo-camera calibration and rough distance estimation using OpenCV and Qt
-  - Implemented camera calibration workflow with chessboard patterns, intrinsic/extrinsic parameter estimation, and image rectification for stereo alignment.
-  - Gained practical exposure to epipolar geometry, triangulation, and 3D perception fundamentals relevant to computer vision research.
- 
 - **Malware Detection - Machine Learning** (Python | PyTorch | Transformers | Deep Learning | NLP | DistilBERT | LIME | SHAP)
   - Built MalBERT-XAI, a multi-view transformer architecture with cross-attention fusion for Android malware detection, achieving 99.5% binary accuracy and 94.3% family classification
   - Engineered a 4-view feature pipeline extracting permissions, API calls, intents, and opcodes from APKs, replacing single-input approach and improving accuracy from 91.6% to 99.5%
   - Implemented a 3-level explainability framework (attention weights + SHAP + LIME) to interpret model decisions at view-level, global, and token-level granularity
-
-- **Pothole Detection and Depth Estimation System** | (Python, OpenCV, YOLO, SQLite)	[Repo](https://github.com/soaebhasan12/pothole-detection-system)
-  - Developed a computer vision pipeline to process video and live camera feeds for pothole detection using YOLO-based object detection.
-  - Integrated MiDaS for relative depth estimation to assess pothole severity and improve scene understanding in road environments.
-  - Built an end-to-end system for detection tracking, timestamped logging, and storage of results in SQLite for analysis and reporting.
-  - Worked on real-time perception, vision-based anomaly detection, and practical deployment of deep learning models in a real-world driving context.
 
 - **AI-Powered Organ Matching Platform** (Django | Python | Scikit-learn | Tailwind | HTMX | Alpine.js)
   - **Problem:** Manual donor-recipient matching is slow and error-prone in organ transplant systems.
