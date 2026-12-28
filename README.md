@@ -63,8 +63,8 @@ solve real problems and learn from experienced collaborators.
   - Deployed as a Django REST API with React/Tailwind frontend
  
 - **Malware Detection - Machine Learning** (Python | PyTorch | Transformers | Deep Learning | NLP | DistilBERT | LIME | SHAP)
-  - Built MalBERT-XAI, a multi-view transformer architecture with cross-attention fusion for Android malware detection, achieving 99.5% binary accuracy and 94.3% family classification
-  - Engineered a 4-view feature pipeline extracting permissions, API calls, intents, and opcodes from APKs, replacing single-input approach and improving accuracy from 91.6% to 99.5%
+  - Built MalBERT-XAI, a multi-view transformer architecture with cross-attention fusion for Android malware detection, achieving 98.63% binary accuracy and 96.48% family classification
+  - Engineered a 4-view feature pipeline extracting permissions, API calls, intents, and opcodes from APKs, replacing single-input approach and improving accuracy
   - Implemented a 3-level explainability framework (attention weights + SHAP + LIME) to interpret model decisions at view-level, global, and token-level granularity
 
 - **AI-Powered Organ Matching Platform** (Django | Python | Scikit-learn | Tailwind | HTMX | Alpine.js)
